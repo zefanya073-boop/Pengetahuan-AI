@@ -55,7 +55,6 @@ title: "Agent Harness"
 ## Contoh / Penerapan
 
 - **Sebelas Sistem Produksi:** Studi kode sumber 2026 membedah Claude Code, Codex CLI, Gemini CLI, Mistral Vibe, OpenHands, Aider, Mini-SWE-Agent, Hermes, Pi, [OpenCode](OpenCode.md), dan OpenClaw, dengan Omnigent sebagai pembanding meta-harness pertama. [1]
-- **Koordinasi Multi-Agen Lokal:** Harness berbasis berkas memakai claim, commit atomik, kartu agen, dan handoff terstruktur (pola serupa [Agent-to-Agent Protocol](Agent-to-Agent%20Protocol.md)) untuk menyelaraskan beberapa agen pada satu workspace. [10]
 - **Di Wiki Ini:** Dirujuk oleh [AI Agent](AI%20Agent.md), [ShellBench](ShellBench.md), [Computer Use](Computer%20Use.md), dan [Standar dan Praktik AI Agent 2026](Standar%20dan%20Praktik%20AI%20Agent%202026.md).
 
 ---
