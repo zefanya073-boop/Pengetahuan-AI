@@ -9,7 +9,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **131 catatan** dalam **5 kategori** · **416 sumber primer terverifikasi** (599 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
+> **131 catatan** dalam **5 kategori** · **424 sumber primer terverifikasi** (610 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
 
 ---
 
@@ -19,9 +19,11 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Agent Sandboxing](wiki/Agent%20Sandboxing.md)**
 - **[Agent-to-Agent Protocol](wiki/Agent-to-Agent%20Protocol.md)**
 - **[AI Agent](wiki/AI%20Agent.md)**
+- **[AI Safety](wiki/AI%20Safety.md)**
 - **[AI Security](wiki/AI%20Security.md)**
 - **[GraphRAG](wiki/GraphRAG.md)**
 - **[Large Language Model](wiki/Large%20Language%20Model.md)**
+- **[Machine Learning](wiki/Machine%20Learning.md)**
 - **[Model Context Protocol](wiki/Model%20Context%20Protocol.md)**
 - **[Multi-Agent System](wiki/Multi-Agent%20System.md)**
 - **[Prompt Injection](wiki/Prompt%20Injection.md)**
