@@ -9,7 +9,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **131 catatan** dalam **5 kategori** · **424 sumber primer terverifikasi** (610 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
+> **131 catatan** dalam **5 kategori** · **430 sumber primer terverifikasi** (620 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
 
 ---
 
@@ -21,6 +21,8 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[AI Agent](wiki/AI%20Agent.md)**
 - **[AI Safety](wiki/AI%20Safety.md)**
 - **[AI Security](wiki/AI%20Security.md)**
+- **[Benchmark](wiki/Benchmark.md)**
+- **[Coding Agent](wiki/Coding%20Agent.md)**
 - **[GraphRAG](wiki/GraphRAG.md)**
 - **[Large Language Model](wiki/Large%20Language%20Model.md)**
 - **[Machine Learning](wiki/Machine%20Learning.md)**
