@@ -7,7 +7,7 @@ title: "Tool Calling"
 
 # Tool Calling
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -17,20 +17,29 @@ title: "Tool Calling"
 
 ## Poin Utama
 
-- **Toolformer:** Menunjukkan LLM dapat belajar mandiri memutuskan API mana yang dipanggil, kapan dipanggil, serta argumen apa yang diteruskan ke keluaran.
-- **Model Teraugmentasi:** Survei *Augmented Language Models* memetakan pemanggilan alat (kalkulator, pencarian, penerjemah kode) sebagai cara mengatasi batas penalaran dan pengetahuan statis.
-- **Akurasi API (Gorilla & BFCL):** Model terlatih khusus seperti Gorilla menekan halusinasi nama/argumen API, sedangkan *Berkeley Function Calling Leaderboard* mengevaluasi ketepatan pemanggilan fungsi secara standar.
-- **Standardisasi Protokol:** [Model Context Protocol](Model%20Context%20Protocol.md) menyatukan penemuan dan pemanggilan alat antaraplikasi lewat skema JSON-RPC 2.0 yang seragam.
+- **Alur Dasar:** Aplikasi mengirim definisi alat (nama, deskripsi, skema JSON argumen); model membalas dengan permintaan pemanggilan, aplikasi menjalankannya, lalu mengirim hasilnya kembali agar model menyusun jawaban, seperti blok `tool_use` dan `tool_result` pada API Claude.
+- **Belajar Memakai Alat:** Toolformer menunjukkan LM dapat belajar sendiri secara *self-supervised* API mana yang dipanggil, kapan, dengan argumen apa, dan bagaimana memakai hasilnya.
+- **Akurasi Argumen:** LLM cenderung menghasilkan argumen keliru dan berhalusinasi tentang pemakaian API; Gorilla yang di-fine-tune melampaui GPT-4 dalam menulis panggilan API, sementara ToolLLM melatih pada 16.464 API REST nyata.
+- **Standardisasi Protokol:** [Model Context Protocol](Model%20Context%20Protocol.md) memungkinkan server mengekspos alat lewat `tools/list` dan `tools/call` berbasis JSON-RPC, dengan anjuran manusia dapat menolak pemanggilan alat.
+
+| Sistem / Tolok Ukur | Fokus | Temuan Kunci |
+|---|---|---|
+| Toolformer | Belajar memakai alat sendiri | Zero-shot membaik, sering setara model jauh lebih besar |
+| Gorilla / APIBench | Panggilan API akurat | Melampaui GPT-4 dan menekan halusinasi API |
+| ToolLLM / ToolBench | Ribuan API nyata | 16.464 API REST dari 49 kategori |
+| τ-bench | Interaksi alat-agen-pengguna | gpt-4o berhasil pada kurang dari 50% tugas |
+| BFCL | Ketepatan function calling | Papan peringkat standar kemampuan function calling dan agentik |
 
 > **⚠️ Batasan / Risiko**
 >
-> Definisi alat yang terlalu banyak membebani [Context Management](Context%20Management.md), dan pemanggilan alat tanpa pembatasan membuka risiko [Prompt Injection](Prompt%20Injection.md) serta eksekusi berbahaya tanpa [Agent Sandboxing](Agent%20Sandboxing.md).
+> Agen pemanggil alat masih tidak konsisten (pass^8 di bawah 25% pada domain ritel τ-bench); definisi alat yang terlalu banyak membebani [Context Management](Context%20Management.md), dan pemanggilan tanpa pembatasan membuka risiko [Prompt Injection](Prompt%20Injection.md) serta eksekusi berbahaya tanpa [Agent Sandboxing](Agent%20Sandboxing.md).
 
 ---
 
 ## Contoh / Penerapan
 
-- **Loop Agen:** Dipakai dalam pola [ReAct](ReAct.md) untuk menjalankan pencarian web, kueri basis data, dan eksekusi kode pada [Coding Agent](Coding%20Agent.md).
+- **Loop Agen:** [ReAct](ReAct.md) menyelingi jejak penalaran dengan aksi sehingga model dapat berinteraksi dengan sumber eksternal seperti basis pengetahuan atau lingkungan, pola yang dipakai [Coding Agent](Coding%20Agent.md) untuk pencarian, kueri, dan eksekusi kode.
+- **API Penyedia Model:** OpenAI, Anthropic, dan Gemini menyediakan *function calling*/*tool use* untuk menghubungkan model ke alat dan API eksternal; Anthropic membedakan alat klien yang dijalankan aplikasi dan alat server yang dijalankan Anthropic.
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](MedPACT.md), [Model Context Protocol](Model%20Context%20Protocol.md), dan [Perkembangan AI Agent November 2026](Perkembangan%20AI%20Agent%20November%202026.md).
 
 ---
@@ -38,17 +47,23 @@ title: "Tool Calling"
 ## Keterkaitan Konsep
 
 - **Induk:** [AI Agent](AI%20Agent.md)
-- **Terkait:** [ReAct](ReAct.md), [Agent Harness](Agent%20Harness.md), [Model Context Protocol](Model%20Context%20Protocol.md)
+- **Terkait:** [ReAct](ReAct.md), [Agent Harness](Agent%20Harness.md), [Model Context Protocol](Model%20Context%20Protocol.md), [Prompt Injection](Prompt%20Injection.md)
 
 ---
 
 ## Sumber
 
-- **Makalah:** [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761v1) — Toolformer: model bahasa belajar sendiri kapan dan bagaimana memanggil API eksternal secara self-supervised.
-- **Survei:** [Augmented Language Models: a Survey](https://arxiv.org/abs/2302.07842v1) — Survei model bahasa yang diperkuat kemampuan penalaran dan penggunaan alat eksternal.
-- **Makalah:** [Gorilla: Large Language Model Connected with Massive APIs](https://arxiv.org/abs/2305.15334) — Gorilla: LLM yang di-fine-tune untuk menulis panggilan API secara akurat dari dokumentasi besar.
-- **Benchmark:** [Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — Papan peringkat BFCL V4 yang mengevaluasi kemampuan function calling dan agentik LLM.
-- **Spesifikasi:** [MCP Specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) — Spesifikasi resmi MCP versi 2026-07-28 yang mendefinisikan pesan, kapabilitas, dan alur protokol.
+- **[1]:** [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761v1) — Toolformer: model bahasa belajar sendiri kapan dan bagaimana memanggil API eksternal secara self-supervised.
+- **[2]:** [Augmented Language Models: a Survey](https://arxiv.org/abs/2302.07842v1) — Survei model bahasa yang diperkuat kemampuan penalaran dan penggunaan alat eksternal.
+- **[3]:** [Gorilla: Large Language Model Connected with Massive APIs](https://arxiv.org/abs/2305.15334) — Gorilla: LLM yang di-fine-tune untuk menulis panggilan API secara akurat dari dokumentasi besar.
+- **[4]:** [Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — Papan peringkat BFCL V4 yang mengevaluasi kemampuan function calling dan agentik LLM.
+- **[5]:** [MCP Specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) — Spesifikasi resmi MCP versi 2026-07-28 yang mendefinisikan pesan, kapabilitas, dan alur protokol.
+- **[6]:** [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](https://arxiv.org/abs/2307.16789) — Kerangka penggunaan alat dengan dataset ToolBench dari 16.464 API REST nyata lintas 49 kategori.
+- **[7]:** [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045) — Benchmark percakapan agen dengan alat dan aturan domain; agen function calling terbaik berhasil kurang dari 50% dan tidak konsisten.
+- **[8]:** [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) — Menyelingi jejak penalaran dan aksi spesifik tugas sehingga LLM dapat berinteraksi dengan sumber eksternal.
+- **[9]:** [Tool use with Claude (Anthropic Docs)](https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview) — Dokumentasi alur tool use Claude dengan blok tool_use dan tool_result serta pembedaan alat klien dan alat server.
+- **[10]:** [Function calling (Gemini API)](https://ai.google.dev/gemini-api/docs/function-calling) — Dokumentasi Gemini tentang menghubungkan model ke alat dan API eksternal lewat deklarasi fungsi berskema.
+- **[11]:** [Tools (MCP Specification 2025-06-18)](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) — Bagian spesifikasi MCP tentang server yang mengekspos alat, permintaan tools/list, dan anjuran manusia dapat menolak pemanggilan.
 
 ---
 

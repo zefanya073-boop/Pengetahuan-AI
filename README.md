@@ -4,7 +4,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **460 sumber primer terverifikasi** (661 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
+> **133 catatan** dalam **5 kategori** · **467 sumber primer terverifikasi** (672 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
 
 ---
 
@@ -28,8 +28,10 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Multi-Agent System](wiki/Multi-Agent%20System.md)**
 - **[On-Device AI](wiki/On-Device%20AI.md)**
 - **[Prompt Injection](wiki/Prompt%20Injection.md)**
+- **[Reasoning Model](wiki/Reasoning%20Model.md)**
 - **[Reinforcement Learning](wiki/Reinforcement%20Learning.md)**
 - **[Reward Hacking](wiki/Reward%20Hacking.md)**
+- **[Tool Calling](wiki/Tool%20Calling.md)**
 
 ---
 
