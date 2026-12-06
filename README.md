@@ -4,7 +4,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **131 catatan** dalam **5 kategori** · **447 sumber primer terverifikasi** (643 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
+> **133 catatan** dalam **5 kategori** · **460 sumber primer terverifikasi** (661 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
 
 ---
 
@@ -22,9 +22,11 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[GraphRAG](wiki/GraphRAG.md)**
 - **[Human Oversight](wiki/Human%20Oversight.md)**
 - **[Large Language Model](wiki/Large%20Language%20Model.md)**
+- **[Local LLM](wiki/Local%20LLM.md)**
 - **[Machine Learning](wiki/Machine%20Learning.md)**
 - **[Model Context Protocol](wiki/Model%20Context%20Protocol.md)**
 - **[Multi-Agent System](wiki/Multi-Agent%20System.md)**
+- **[On-Device AI](wiki/On-Device%20AI.md)**
 - **[Prompt Injection](wiki/Prompt%20Injection.md)**
 - **[Reinforcement Learning](wiki/Reinforcement%20Learning.md)**
 - **[Reward Hacking](wiki/Reward%20Hacking.md)**
@@ -152,7 +154,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🧠 Machine Learning
 
-*25 catatan*
+*27 catatan*
 
 - **[Active Learning](wiki/Active%20Learning.md)** — Model memilih data untuk dilabeli
 - **[Agentic Reinforcement Learning](wiki/Agentic%20Reinforcement%20Learning.md)** — RL untuk agen LLM otonom
@@ -166,9 +168,11 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Inference](wiki/Inference.md)** — Penarikan kesimpulan atau pemakaian model
 - **[Interpretability](wiki/Interpretability.md)** — Kemudahan memahami cara kerja model
 - **[Knowledge Distillation](wiki/Knowledge%20Distillation.md)** — Pemindahan pengetahuan ke model kecil
+- **[Local LLM](wiki/Local%20LLM.md)** — LLM yang berjalan di laptop atau PC
 - **[Machine Learning](wiki/Machine%20Learning.md)** — Belajar pola dari data
 - **[Mixture of Experts](wiki/Mixture%20of%20Experts.md)** — Arsitektur sparse dengan expert terpilih
 - **[Natural Language Processing](wiki/Natural%20Language%20Processing.md)** — Pemrosesan bahasa alami oleh komputer
+- **[On-Device AI](wiki/On-Device%20AI.md)** — Inferensi AI langsung di ponsel
 - **[Out-Of-Distribution](wiki/Out-Of-Distribution.md)** — Data di luar distribusi latih
 - **[Proximal Policy Optimization](wiki/Proximal%20Policy%20Optimization.md)** — Algoritma policy gradient
 - **[Quantization](wiki/Quantization.md)** — Penurunan presisi untuk efisiensi model
