@@ -9,7 +9,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **131 catatan** dalam **5 kategori** · **402 sumber primer terverifikasi** (575 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
+> **131 catatan** dalam **5 kategori** · **407 sumber primer terverifikasi** (586 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
 
 ---
 
@@ -18,6 +18,8 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Agent Harness](wiki/Agent%20Harness.md)**
 - **[Agent Sandboxing](wiki/Agent%20Sandboxing.md)**
 - **[Agent-to-Agent Protocol](wiki/Agent-to-Agent%20Protocol.md)**
+- **[AI Agent](wiki/AI%20Agent.md)**
+- **[AI Security](wiki/AI%20Security.md)**
 - **[GraphRAG](wiki/GraphRAG.md)**
 - **[Model Context Protocol](wiki/Model%20Context%20Protocol.md)**
 - **[Multi-Agent System](wiki/Multi-Agent%20System.md)**
