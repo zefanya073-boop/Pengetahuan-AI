@@ -7,7 +7,7 @@ title: "Standar dan Praktik AI Agent 2026"
 
 # Standar dan Praktik AI Agent 2026
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >

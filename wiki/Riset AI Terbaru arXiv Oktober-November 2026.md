@@ -7,7 +7,7 @@ title: "Riset AI Terbaru arXiv Oktober-November 2026"
 
 # Riset AI Terbaru arXiv Oktober-November 2026
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >

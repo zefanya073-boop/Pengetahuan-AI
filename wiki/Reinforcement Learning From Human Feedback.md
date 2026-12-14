@@ -7,7 +7,7 @@ title: "Reinforcement Learning From Human Feedback"
 
 # Reinforcement Learning From Human Feedback
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >

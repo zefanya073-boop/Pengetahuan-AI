@@ -7,7 +7,7 @@ title: "Keamanan Computer Use dan AI Agent"
 
 # Keamanan Computer Use dan AI Agent
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -26,7 +26,7 @@ title: "Keamanan Computer Use dan AI Agent"
 
 > **⚠️ Batasan / Risiko**
 >
-> Pengguna menyetujui sekitar 93% permintaan izin sehingga [Human Oversight](Human%20Oversight.md) melemah akibat kelelahan persetujuan. Anthropic menyatakan tidak ada agen peramban yang kebal prompt injection. [5][8]
+> Pengguna menyetujui sekitar 93% permintaan izin sehingga [Human Oversight](Human%20Oversight.md) melemah akibat kelelahan persetujuan. [5] Anthropic juga terus melatih ketahanan agen peramban terhadap prompt injection. [8]
 
 ---
 

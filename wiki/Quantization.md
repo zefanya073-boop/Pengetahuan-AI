@@ -7,7 +7,7 @@ title: "Quantization"
 
 # Quantization
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >

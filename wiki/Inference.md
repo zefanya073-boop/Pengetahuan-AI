@@ -7,24 +7,36 @@ title: "Inference"
 
 # Inference
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
-> Langkah penalaran dari premis ke kesimpulan, atau dalam [Machine Learning](Machine%20Learning.md) berarti pemakaian model terlatih untuk membuat prediksi. Terkait dengan [Reasoning Model](Reasoning%20Model.md).
+> Dalam [Machine Learning](Machine%20Learning.md), inferensi adalah pemakaian model terlatih untuk membuat prediksi pada data baru. Untuk LLM, efisiensi inferensi dan alokasi komputasi saat uji kini sama pentingnya dengan ukuran model, terutama pada [Reasoning Model](Reasoning%20Model.md).
 
 ---
 
 ## Poin Utama
 
-- **Jenis:** Deduksi dan induksi, serta abduksi sebagai jenis ketiga yang diusulkan.
-- **Efisiensi:** [BELT](BELT.md) mengurangi token yang dibangkitkan rata-rata 41–51% pada dua model di lima benchmark matematika.
-- **Kaitan:** Lihat [Reasoning Model](Reasoning%20Model.md).
+- **Definisi:** Inferensi AI adalah model terlatih memprediksi data baru dengan hanya lintasan maju, dapat berupa batch atau daring. [1]
+- **Komputasi Saat Uji:** Alokasi komputasi saat uji yang optimal per prompt lebih dari 4 kali lebih efisien daripada best-of-N, dan model kecil dapat mengungguli model 14 kali lebih besar. [2]
+- **Self-Consistency:** Mengambil jawaban paling konsisten dari banyak jalur penalaran menaikkan akurasi GSM8K sebesar 17,9%. [3]
+- **Berhenti Lebih Awal:** [BELT](BELT.md) mengurangi token yang dibangkitkan 41–51% pada dua model di lima benchmark matematika tanpa kehilangan akurasi. [4]
+
+| Teknik Efisiensi | Hasil | Sumber |
+|---|---|---|
+| **Speculative Decoding** | 2–3 kali lebih cepat pada T5-XXL dengan keluaran identik | [5] |
+| **PagedAttention (vLLM)** | Throughput 2–4 kali lebih tinggi pada latensi sama | [6] |
+| **FlashAttention** | Atensi eksak sadar-IO, 3 kali lebih cepat pada GPT-2 | [7] |
+
+> **⚠️ Batasan / Risiko**
+>
+> Model penalaran mirip o1 cenderung berpikir berlebihan pada soal sederhana, memboroskan komputasi inferensi. [8]
 
 ---
 
 ## Contoh / Penerapan
 
+- **Penyajian LLM:** vLLM dan FlashAttention dipakai untuk menekan biaya memori dan waktu inferensi. [6][7]
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI arXiv 1-28 Oktober 2026](Riset%20AI%20arXiv%201-28%20Oktober%202026.md); baca juga [Reasoning Model](Reasoning%20Model.md).
 
 ---
@@ -32,15 +44,20 @@ title: "Inference"
 ## Keterkaitan Konsep
 
 - **Induk:** [Machine Learning](Machine%20Learning.md)
-- **Terkait:** [Reasoning Model](Reasoning%20Model.md), [Context Management](Context%20Management.md)
+- **Terkait:** [Reasoning Model](Reasoning%20Model.md), [BELT](BELT.md)
 
 ---
 
 ## Sumber
 
-- **Ensiklopedia:** [Inference (Wikipedia)](https://en.wikipedia.org/wiki/Inference) — Ensiklopedia tentang inferensi sebagai langkah penalaran dari premis ke kesimpulan, termasuk deduksi, induksi, dan abduksi.
-- **Situs Resmi:** [What is AI inference? (IBM)](https://www.ibm.com/think/topics/ai-inference) — Artikel IBM tentang inferensi AI, yaitu memakai model terlatih untuk memprediksi data baru.
-- **Makalah:** [Same Beliefs, Different Policies](https://arxiv.org/abs/2610.30450v2) — Memperlakukan kapan berhenti bernalar sebagai masalah metareasoning dan memisahkan prediksi hasil dari kebijakan berhenti.
+- **[1]:** [What is AI inference? (IBM)](https://www.ibm.com/think/topics/ai-inference) — Inferensi AI sebagai model terlatih yang memprediksi data baru, beserta jenis dan lingkungan penerapannya.
+- **[2]:** [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](https://arxiv.org/abs/2408.03314) — Alokasi komputasi saat uji yang optimal lebih dari 4 kali lebih efisien daripada best-of-N.
+- **[3]:** [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171) — Memilih jawaban paling konsisten dari banyak jalur penalaran, GSM8K naik 17,9%.
+- **[4]:** [Same Beliefs, Different Policies](https://arxiv.org/abs/2610.30450v2) — BELT memangkas token 41% (Qwen3-1.7B) dan 51% (OLMo-3-7B-Think) tanpa kehilangan akurasi.
+- **[5]:** [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) — Percepatan 2–3 kali pada T5-XXL tanpa pelatihan ulang dan dengan keluaran identik.
+- **[6]:** [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180) — PagedAttention dan vLLM menaikkan throughput 2–4 kali.
+- **[7]:** [FlashAttention](https://arxiv.org/abs/2205.14135) — Atensi eksak sadar-IO yang mempercepat pelatihan dan inferensi Transformer.
+- **[8]:** [Do NOT Think That Much for 2+3=?](https://arxiv.org/abs/2412.21187) — Mengkaji overthinking model mirip o1 dan strategi self-training untuk memangkas komputasi.
 
 ---
 

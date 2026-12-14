@@ -7,30 +7,37 @@ title: "OpenCode"
 
 # OpenCode
 
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
-> [Coding Agent](Coding%20Agent.md) sumber terbuka lintas antarmuka (terminal, desktop, dan ekstensi IDE) yang agnostik penyedia dan mendukung berbagai [Large Language Model](Large%20Language%20Model.md). Sering dipasangkan dengan [OpenRouter](OpenRouter.md) untuk akses banyak model melalui satu kunci API.
+> [Coding Agent](Coding%20Agent.md) sumber terbuka berlisensi MIT yang berjalan di terminal, desktop, dan web, serta agnostik penyedia model. OpenCode terhubung ke lebih dari 200 penyedia [Large Language Model](Large%20Language%20Model.md) dan mendukung [Model Context Protocol](Model%20Context%20Protocol.md).
 
 ---
 
 ## Poin Utama
 
-- **Agnostik Model:** Mendukung model dari berbagai penyedia termasuk Claude, GPT, Gemini, dan ratusan model lewat integrasi bawaan [OpenRouter](OpenRouter.md).
-- **Konfigurasi Fleksibel:** Pengaturan penyedia, perutean, dan fallback dapat ditetapkan pada berkas proyek `opencode.json` tanpa terkunci pada satu vendor.
-- **Ekosistem Terbuka:** Kode sumber tersedia secara terbuka di GitHub dengan dokumentasi resmi untuk integrasi alat, [Model Context Protocol](Model%20Context%20Protocol.md), dan alur kerja pengembang.
-- **Penggunaan Riset:** Dipakai sebagai agen penyerang otomatis dalam studi audit kebocoran rahasia [Nevan](Nevan.md).
+- **Agnostik Model:** Terhubung ke lebih dari 200 penyedia LLM lewat Models.dev, termasuk model lokal. [1][2]
+- **Antarmuka:** Tersedia sebagai CLI, aplikasi desktop, dan web; penyedia dihubungkan di TUI dengan `/connect`. [3]
+- **Pemilihan Model:** Setelah `/connect`, model dipilih lewat `/models`. [2]
+- **Konfigurasi:** Pengaturan disimpan di `opencode.json` atau `opencode.jsonc`, berlapis dari direktori global, proyek, dan sistem. [4]
+
+| Fitur | Isi | Sumber |
+|---|---|---|
+| **MCP** | Server lokal stdio dan remote Streamable HTTP | [5] |
+| **Izin** | Aturan allow, deny, atau ask per aksi dan sumber daya | [6] |
+| **Repositori** | Kode sumber berlisensi MIT di GitHub | [7] |
+| **Riset Keamanan** | Dipakai sebagai agen penyerang dalam studi Nevan | [8] |
 
 > **⚠️ Batasan / Risiko**
 >
-> Kebebasan menghubungkan banyak penyedia dan alat lokal memperluas permukaan serangan jika tidak diimbangi [Agent Sandboxing](Agent%20Sandboxing.md) dan pembatasan [Boundary Contracts](Boundary%20Contracts.md).
+> Tanpa aturan izin yang ketat, agen dapat menjalankan aksi berisiko; default untuk aksi tanpa aturan adalah `ask`, tetapi kebijakan dasar bawaan juga berlaku [6]. Lihat [Agent Sandboxing](Agent%20Sandboxing.md).
 
 ---
 
 ## Contoh / Penerapan
 
-- **Alur Coding Harian:** Pengembang menjalankan `opencode` di terminal proyek lalu memilih penyedia lewat `/connect` dan daftar model lewat `/models`.
+- **Uji Banyak Model:** Dikombinasikan dengan katalog [OpenRouter](OpenRouter.md) untuk mengakses ratusan model. [8][9]
 - **Di Wiki Ini:** Dirujuk oleh [Nevan](Nevan.md); pelengkap praktis bagi [Agent Harness](Agent%20Harness.md) dan [OpenRouter](OpenRouter.md).
 
 ---
@@ -44,10 +51,15 @@ title: "OpenCode"
 
 ## Sumber
 
-- **Situs Resmi:** [OpenCode](https://opencode.ai/) — Situs resmi OpenCode, coding agent sumber terbuka yang terhubung dengan model dari lebih dari 200 penyedia.
-- **Dokumentasi:** [OpenCode Documentation](https://opencode.ai/docs/) — Panduan instalasi OpenCode sebagai CLI, aplikasi desktop, web, atau Docker serta konfigurasi penyedia modelnya.
-- **Repositori:** [anomalyco/opencode (GitHub)](https://github.com/anomalyco/opencode) — Repositori kode sumber resmi proyek coding agent terbuka OpenCode di GitHub.
-- **Makalah:** [Nevan](https://arxiv.org/abs/2611.21956) — Studi Capture-the-Flag yang memakai OpenCode sebagai agen penyerang untuk menguji kebocoran rahasia system prompt pada 363 model OpenRouter.
+- **[1]:** [OpenCode](https://opencode.ai/) — Coding agent sumber terbuka untuk lebih dari 200 penyedia LLM, berlisensi MIT.
+- **[2]:** [Providers (OpenCode Docs)](https://opencode.ai/docs/providers/) — Katalog penyedia dari models.dev serta perintah `/connect` dan `/models`.
+- **[3]:** [OpenCode Documentation](https://opencode.ai/docs/) — Pengantar antarmuka CLI, desktop, dan web.
+- **[4]:** [Config (OpenCode Docs)](https://opencode.ai/docs/config/) — Konfigurasi `opencode.json(c)` berlapis global, proyek, dan sistem.
+- **[5]:** [MCP servers (OpenCode Docs)](https://opencode.ai/docs/mcp-servers/) — Dukungan server MCP lokal dan remote.
+- **[6]:** [Permissions (OpenCode Docs)](https://opencode.ai/docs/permissions/) — Aturan izin allow, deny, dan ask.
+- **[7]:** [anomalyco/opencode (GitHub)](https://github.com/anomalyco/opencode) — Repositori kode sumber resmi OpenCode.
+- **[8]:** [Nevan](https://arxiv.org/abs/2611.21956) — Studi Capture-the-Flag yang memakai OpenCode bertenaga DeepSeek V4.1 Flash sebagai penyerang.
+- **[9]:** [OpenRouter Models](https://openrouter.ai/models) — Katalog ratusan model dengan harga dan panjang konteks.
 
 ---
 

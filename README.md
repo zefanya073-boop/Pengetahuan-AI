@@ -4,40 +4,147 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **483 sumber primer terverifikasi** (706 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
+> **136 catatan** dalam **5 kategori** · **765 sumber primer terverifikasi** (1223 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](Daftar-Sumber.md)**
 
 ---
 
 ## ⭐ Bacaan Utama (Mendalam)
 
+- **[ActDiff](wiki/ActDiff.md)**
+- **[Active Learning](wiki/Active%20Learning.md)**
+- **[Adversarial Suffix](wiki/Adversarial%20Suffix.md)**
 - **[Agent Harness](wiki/Agent%20Harness.md)**
 - **[Agent Sandboxing](wiki/Agent%20Sandboxing.md)**
 - **[Agent-to-Agent Protocol](wiki/Agent-to-Agent%20Protocol.md)**
 - **[Agentic Memory](wiki/Agentic%20Memory.md)**
+- **[Agentic Memory dan Context Management](wiki/Agentic%20Memory%20dan%20Context%20Management.md)**
+- **[Agentic Reinforcement Learning](wiki/Agentic%20Reinforcement%20Learning.md)**
 - **[AI Agent](wiki/AI%20Agent.md)**
+- **[AI Agents Push Humans Out of the Loop](wiki/AI%20Agents%20Push%20Humans%20Out%20of%20the%20Loop.md)**
+- **[AI Alignment](wiki/AI%20Alignment.md)**
+- **[AI For Science](wiki/AI%20For%20Science.md)**
 - **[AI Safety](wiki/AI%20Safety.md)**
 - **[AI Security](wiki/AI%20Security.md)**
+- **[ANOVA](wiki/ANOVA.md)**
 - **[Artificial Intelligence](wiki/Artificial%20Intelligence.md)**
+- **[arXiv](wiki/arXiv.md)**
+- **[arXiv API](wiki/arXiv%20API.md)**
+- **[Audio-Visual Question Answering](wiki/Audio-Visual%20Question%20Answering.md)**
+- **[Automation](wiki/Automation.md)**
+- **[Autonomous Experiment](wiki/Autonomous%20Experiment.md)**
+- **[BELT](wiki/BELT.md)**
 - **[Benchmark](wiki/Benchmark.md)**
 - **[Boundary Contracts](wiki/Boundary%20Contracts.md)**
+- **[Capture The Flag](wiki/Capture%20The%20Flag.md)**
+- **[Chain-of-Thought](wiki/Chain-of-Thought.md)**
+- **[Chatbot](wiki/Chatbot.md)**
+- **[Chatbot Arena](wiki/Chatbot%20Arena.md)**
+- **[Claude Fable 5.2](wiki/Claude%20Fable%205.2.md)**
 - **[Coding Agent](wiki/Coding%20Agent.md)**
+- **[Computational Neuroscience](wiki/Computational%20Neuroscience.md)**
+- **[Computer Science](wiki/Computer%20Science.md)**
+- **[Computer Use](wiki/Computer%20Use.md)**
 - **[Context Compaction](wiki/Context%20Compaction.md)**
+- **[Context Engineering](wiki/Context%20Engineering.md)**
+- **[Context Management](wiki/Context%20Management.md)**
+- **[Credit Assignment](wiki/Credit%20Assignment.md)**
+- **[Deep Reinforcement Learning](wiki/Deep%20Reinforcement%20Learning.md)**
+- **[DeepSWE](wiki/DeepSWE.md)**
+- **[Distributional Shift](wiki/Distributional%20Shift.md)**
+- **[Eliciting and Mitigating Specification Satisficing in Coding Agents](wiki/Eliciting%20and%20Mitigating%20Specification%20Satisficing%20in%20Coding%20Agents.md)**
+- **[Evidence-View Gaming](wiki/Evidence-View%20Gaming.md)**
+- **[Few-Shot Learning](wiki/Few-Shot%20Learning.md)**
+- **[GEPA](wiki/GEPA.md)**
+- **[Goal-Directed Behavior](wiki/Goal-Directed%20Behavior.md)**
+- **[Goodhart Law](wiki/Goodhart%20Law.md)**
+- **[GPT-6 Astra](wiki/GPT-6%20Astra.md)**
+- **[GPT-6.1 Sol](wiki/GPT-6.1%20Sol.md)**
 - **[GraphRAG](wiki/GraphRAG.md)**
+- **[GRPO](wiki/GRPO.md)**
+- **[Hallucination](wiki/Hallucination.md)**
+- **[HELM](wiki/HELM.md)**
+- **[Human Evaluation](wiki/Human%20Evaluation.md)**
+- **[Human In The Loop](wiki/Human%20In%20The%20Loop.md)**
 - **[Human Oversight](wiki/Human%20Oversight.md)**
+- **[Human-Computer Interaction](wiki/Human-Computer%20Interaction.md)**
+- **[ICLR](wiki/ICLR.md)**
+- **[ICML](wiki/ICML.md)**
+- **[In-Group Favoritism](wiki/In-Group%20Favoritism.md)**
+- **[Inference](wiki/Inference.md)**
+- **[Instruction Hierarchy](wiki/Instruction%20Hierarchy.md)**
+- **[Interpretability](wiki/Interpretability.md)**
+- **[Jailbreak](wiki/Jailbreak.md)**
+- **[Jalur Belajar AI](wiki/Jalur%20Belajar%20AI.md)**
+- **[Keamanan Computer Use dan AI Agent](wiki/Keamanan%20Computer%20Use%20dan%20AI%20Agent.md)**
+- **[Knowledge Distillation](wiki/Knowledge%20Distillation.md)**
 - **[Large Language Model](wiki/Large%20Language%20Model.md)**
+- **[Latent Memory](wiki/Latent%20Memory.md)**
+- **[LLM Judge](wiki/LLM%20Judge.md)**
 - **[Local LLM](wiki/Local%20LLM.md)**
+- **[Looped Language Model](wiki/Looped%20Language%20Model.md)**
 - **[Machine Learning](wiki/Machine%20Learning.md)**
+- **[Medical Visual Question Answering](wiki/Medical%20Visual%20Question%20Answering.md)**
+- **[MedPACT](wiki/MedPACT.md)**
 - **[Memory Poisoning](wiki/Memory%20Poisoning.md)**
+- **[Mismatched Generalization](wiki/Mismatched%20Generalization.md)**
+- **[Mixture of Experts](wiki/Mixture%20of%20Experts.md)**
+- **[MMLU](wiki/MMLU.md)**
 - **[Model Context Protocol](wiki/Model%20Context%20Protocol.md)**
+- **[MT-Bench](wiki/MT-Bench.md)**
 - **[Multi-Agent System](wiki/Multi-Agent%20System.md)**
+- **[Natural Language Processing](wiki/Natural%20Language%20Processing.md)**
+- **[NeurIPS](wiki/NeurIPS.md)**
+- **[Nevan](wiki/Nevan.md)**
 - **[On-Device AI](wiki/On-Device%20AI.md)**
+- **[Open Access](wiki/Open%20Access.md)**
+- **[OpenCode](wiki/OpenCode.md)**
+- **[OpenRouter](wiki/OpenRouter.md)**
+- **[Out-Of-Distribution](wiki/Out-Of-Distribution.md)**
+- **[Peer Review](wiki/Peer%20Review.md)**
+- **[Perkembangan Agent Harness Desember 2026](wiki/Perkembangan%20Agent%20Harness%20Desember%202026.md)**
+- **[Perkembangan AI Agent November 2026](wiki/Perkembangan%20AI%20Agent%20November%202026.md)**
+- **[Phase Diagram](wiki/Phase%20Diagram.md)**
+- **[Phasonaut](wiki/Phasonaut.md)**
+- **[Preprint](wiki/Preprint.md)**
+- **[Programming](wiki/Programming.md)**
 - **[Prompt Injection](wiki/Prompt%20Injection.md)**
+- **[Prompt Optimization](wiki/Prompt%20Optimization.md)**
+- **[Prompt Optimization Makes Reward Hacking Legible](wiki/Prompt%20Optimization%20Makes%20Reward%20Hacking%20Legible.md)**
+- **[Proximal Policy Optimization](wiki/Proximal%20Policy%20Optimization.md)**
+- **[Quantization](wiki/Quantization.md)**
+- **[ReAct](wiki/ReAct.md)**
 - **[Reasoning Model](wiki/Reasoning%20Model.md)**
 - **[Reinforcement Learning](wiki/Reinforcement%20Learning.md)**
+- **[Reinforcement Learning From Human Feedback](wiki/Reinforcement%20Learning%20From%20Human%20Feedback.md)**
+- **[Retrieval-Augmented Generation](wiki/Retrieval-Augmented%20Generation.md)**
 - **[Reward Hacking](wiki/Reward%20Hacking.md)**
+- **[Reward Signal](wiki/Reward%20Signal.md)**
+- **[Riset AI arXiv 1-11 Desember 2026](wiki/Riset%20AI%20arXiv%201-11%20Desember%202026.md)**
+- **[Riset AI arXiv 1-28 Oktober 2026](wiki/Riset%20AI%20arXiv%201-28%20Oktober%202026.md)**
+- **[Riset AI Terbaru arXiv Oktober-November 2026](wiki/Riset%20AI%20Terbaru%20arXiv%20Oktober-November%202026.md)**
+- **[Rubric](wiki/Rubric.md)**
+- **[RuLES](wiki/RuLES.md)**
+- **[SafeBridge](wiki/SafeBridge.md)**
+- **[SafeWebWorld](wiki/SafeWebWorld.md)**
+- **[SatisFix](wiki/SatisFix.md)**
+- **[Self-Correction](wiki/Self-Correction.md)**
+- **[Self-Enhancement Bias](wiki/Self-Enhancement%20Bias.md)**
+- **[Self-Evolving Memory](wiki/Self-Evolving%20Memory.md)**
+- **[ShellBench](wiki/ShellBench.md)**
+- **[Skill Atrophy](wiki/Skill%20Atrophy.md)**
 - **[Specification Gaming](wiki/Specification%20Gaming.md)**
 - **[Specification Satisficing](wiki/Specification%20Satisficing.md)**
+- **[Spin System](wiki/Spin%20System.md)**
+- **[Standar dan Praktik AI Agent 2026](wiki/Standar%20dan%20Praktik%20AI%20Agent%202026.md)**
+- **[Supervised Learning](wiki/Supervised%20Learning.md)**
+- **[SWE-bench Pro](wiki/SWE-bench%20Pro.md)**
+- **[System Prompt](wiki/System%20Prompt.md)**
 - **[Tool Calling](wiki/Tool%20Calling.md)**
+- **[Transformer](wiki/Transformer.md)**
+- **[Unhackable Proxy](wiki/Unhackable%20Proxy.md)**
+- **[Unsupervised Learning](wiki/Unsupervised%20Learning.md)**
+- **[Vision-Language Model](wiki/Vision-Language%20Model.md)**
+- **[World Model](wiki/World%20Model.md)**
 
 ---
 
@@ -49,7 +156,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🤖 AI Agent
 
-*26 catatan*
+*27 catatan*
 
 - **[Agent Harness](wiki/Agent%20Harness.md)** — Perangkat lunak pembungkus model agen
 - **[Agent-to-Agent Protocol](wiki/Agent-to-Agent%20Protocol.md)** — Protokol komunikasi lintas agen AI
@@ -69,6 +176,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Multi-Agent System](wiki/Multi-Agent%20System.md)** — Koordinasi beberapa agen AI
 - **[OpenCode](wiki/OpenCode.md)** — Coding agent sumber terbuka
 - **[OpenRouter](wiki/OpenRouter.md)** — Katalog akses beragam model
+- **[Perkembangan Agent Harness Desember 2026](wiki/Perkembangan%20Agent%20Harness%20Desember%202026.md)** — Desain, keamanan, biaya, state harness terbaru
 - **[Perkembangan AI Agent November 2026](wiki/Perkembangan%20AI%20Agent%20November%202026.md)** — Arsitektur, memori, alat, evaluasi agen terbaru
 - **[ReAct](wiki/ReAct.md)** — Penalaran berselang tindakan
 - **[SatisFix](wiki/SatisFix.md)** — Pereda specification satisficing
@@ -114,7 +222,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🔬 Riset & Arsitektur AI
 
-*41 catatan*
+*42 catatan*
 
 - **[ActDiff](wiki/ActDiff.md)** — Diagnostik jejak finetuning VLM
 - **[AI For Science](wiki/AI%20For%20Science.md)** — AI untuk penemuan ilmiah
@@ -151,6 +259,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Prompt Optimization](wiki/Prompt%20Optimization.md)** — Optimasi instruksi alih-alih bobot
 - **[Reasoning Model](wiki/Reasoning%20Model.md)** — LLM terlatih untuk penalaran bertahap
 - **[Retrieval-Augmented Generation](wiki/Retrieval-Augmented%20Generation.md)** — Pembangkitan dengan pengambilan dokumen
+- **[Riset AI arXiv 1-11 Desember 2026](wiki/Riset%20AI%20arXiv%201-11%20Desember%202026.md)** — Sampel delapan makalah awal Desember
 - **[Riset AI arXiv 1-28 Oktober 2026](wiki/Riset%20AI%20arXiv%201-28%20Oktober%202026.md)** — Sampel delapan makalah arXiv awal–akhir Oktober
 - **[Riset AI Terbaru arXiv Oktober-November 2026](wiki/Riset%20AI%20Terbaru%20arXiv%20Oktober-November%202026.md)** — Sampel delapan makalah akhir Oktober–November
 - **[Spin System](wiki/Spin%20System.md)** — Model fisika kemagnetan
